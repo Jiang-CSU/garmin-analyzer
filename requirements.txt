@@ -1,0 +1,3 @@
+garminconnect
+matplotlib
+numpy
